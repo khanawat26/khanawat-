@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="p4Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" rx="16" fill="#0b1120"/>
+  
+  <!-- Kanban Board Mockup -->
+  <!-- Column 1: Backlog -->
+  <rect x="25" y="40" width="165" height="300" rx="10" fill="#1e293b" opacity="0.9"/>
+  <rect x="40" y="55" width="70" height="12" rx="4" fill="#64748b"/>
+  <rect x="40" y="85" width="135" height="70" rx="8" fill="#334155"/>
+  <rect x="52" y="100" width="90" height="8" rx="3" fill="#cbd5e1"/>
+  <rect x="52" y="118" width="50" height="6" rx="2" fill="#94a3b8"/>
+  <circle cx="155" cy="140" r="8" fill="#f59e0b"/>
+
+  <rect x="40" y="170" width="135" height="70" rx="8" fill="#334155"/>
+  <rect x="52" y="185" width="110" height="8" rx="3" fill="#cbd5e1"/>
+  <rect x="52" y="203" width="70" height="6" rx="2" fill="#94a3b8"/>
+
+  <!-- Column 2: In Progress -->
+  <rect x="215" y="40" width="165" height="300" rx="10" fill="#1e293b" opacity="0.9"/>
+  <rect x="230" y="55" width="80" height="12" rx="4" fill="#38bdf8"/>
+  <rect x="230" y="85" width="135" height="85" rx="8" fill="#334155" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="242" y="100" width="110" height="8" rx="3" fill="#f8fafc"/>
+  <rect x="242" y="116" width="80" height="6" rx="2" fill="#94a3b8"/>
+  <!-- Progress bar -->
+  <rect x="242" y="138" width="110" height="6" rx="3" fill="#0f172a"/>
+  <rect x="242" y="138" width="75" height="6" rx="3" fill="#38bdf8"/>
+
+  <!-- Column 3: Completed -->
+  <rect x="405" y="40" width="165" height="300" rx="10" fill="#1e293b" opacity="0.9"/>
+  <rect x="420" y="55" width="60" height="12" rx="4" fill="#10b981"/>
+  <rect x="420" y="85" width="135" height="65" rx="8" fill="#334155"/>
+  <rect x="432" y="100" width="100" height="8" rx="3" fill="#cbd5e1"/>
+  <circle cx="535" cy="132" r="8" fill="#10b981"/>
+  <rect x="420" y="165" width="135" height="65" rx="8" fill="#334155"/>
+  <rect x="432" y="180" width="90" height="8" rx="3" fill="#cbd5e1"/>
+  <circle cx="535" cy="212" r="8" fill="#10b981"/>
+</svg>
